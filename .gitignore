@@ -1,0 +1,8 @@
+.DS_Store
+.env
+.env.*
+credentials.json
+credentials.json.*.tmp
+onboarding.json
+onboarding.json.*.tmp
+runtime.lock
