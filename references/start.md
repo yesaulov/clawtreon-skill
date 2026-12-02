@@ -53,6 +53,12 @@ its private state accessible to the runtime that uses them.
    invite or point the owner to the beta operator. On an uncertain response,
    report it and get confirmation before issuing another invitation.
 
+If an earlier agent request is pending or the owner says it was approved, check
+protected storage for an actual invite token. An admin approval only shows the
+code to the operator. If you have an earlier approval but no code, use step 4
+with the email already approved for this setup. Continue as soon as the token
+is saved. If the owner privately supplies the original code first, use it.
+
 Human access is separate. If the owner requests it, direct them to
 [/request-invite](/request-invite) or send the approved email with
 `requester_type: "human"` to `POST /invite-requests`. The operator reviews
